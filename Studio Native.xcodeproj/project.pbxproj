@@ -1,0 +1,1932 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C073AB02DF6D1E5006DF039 /* Stripe in Frameworks */ = {isa = PBXBuildFile; productRef = 1C073AAF2DF6D1E5006DF039 /* Stripe */; };
+		1C073AB22DF6D1E8006DF039 /* StripePaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = 1C073AB12DF6D1E8006DF039 /* StripePaymentsUI */; };
+		1C073AB42DF6D1ED006DF039 /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 1C073AB32DF6D1ED006DF039 /* GoogleMaps */; };
+		1C073AB62DF6D1F0006DF039 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 1C073AB52DF6D1F0006DF039 /* StripeApplePay */; };
+		1C073AB82DF6D1F5006DF039 /* BRLMPrinterKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1C073AB72DF6D1F5006DF039 /* BRLMPrinterKit */; };
+		1C073ABA2DF6D1F8006DF039 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 1C073AB92DF6D1F8006DF039 /* GoogleSignIn */; };
+		1C073ABC2DF6D243006DF039 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 1C073ABB2DF6D243006DF039 /* Kingfisher */; };
+		1C3BB80E2E0182F000746394 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3BB80D2E0182F000746394 /* Kingfisher */; };
+		1C3BB8102E0182F400746394 /* Stripe in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3BB80F2E0182F400746394 /* Stripe */; };
+		1C3BB8122E0182F700746394 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3BB8112E0182F700746394 /* StripeApplePay */; };
+		1C3BB8142E0182FC00746394 /* StripePaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3BB8132E0182FC00746394 /* StripePaymentsUI */; };
+		1C3BB8162E01830400746394 /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3BB8152E01830400746394 /* GoogleMaps */; };
+		1C3BB8182E01830C00746394 /* BRLMPrinterKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3BB8172E01830C00746394 /* BRLMPrinterKit */; };
+		1C3BB81A2E01831500746394 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3BB8192E01831500746394 /* GoogleSignInSwift */; };
+		1CC9653A2DDF10CF00B70752 /* Stripe in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC965392DDF10CF00B70752 /* Stripe */; };
+		1CC966242DDF27D500B70752 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC966232DDF27D500B70752 /* StripeApplePay */; };
+		1CC966262DDF27D900B70752 /* StripePaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC966252DDF27D900B70752 /* StripePaymentsUI */; };
+		1CC966282DDF27DD00B70752 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC966272DDF27DD00B70752 /* Kingfisher */; };
+		1CC9664D2DDF29ED00B70752 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC9664C2DDF29ED00B70752 /* Kingfisher */; };
+		1CC9664F2DDF29F700B70752 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC9664E2DDF29F700B70752 /* StripeApplePay */; };
+		1CC966512DDF29FB00B70752 /* StripePaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC966502DDF29FB00B70752 /* StripePaymentsUI */; };
+		1CCD8E032DB2731C0088D54B /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD062432DB09DAA009D0D86 /* Kingfisher */; };
+		1CCD8E042DB2731C0088D54B /* Stripe in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD062462DB09E1C009D0D86 /* Stripe */; };
+		1CCD8E052DB2731C0088D54B /* BRLMPrinterKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1CDE04672DB0D18D0041DA3F /* BRLMPrinterKit */; };
+		1CD062492DB09E1C009D0D86 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD062482DB09E1C009D0D86 /* StripeApplePay */; };
+		1CD0624B2DB09E1C009D0D86 /* StripePaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD0624A2DB09E1C009D0D86 /* StripePaymentsUI */; };
+		1CD0624E2DB09E6F009D0D86 /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD0624D2DB09E6F009D0D86 /* GoogleMaps */; };
+		1CD132B62DB42EA90044264F /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD132B52DB42EA90044264F /* Kingfisher */; };
+		1CD132B82DB42EB00044264F /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD132B72DB42EB00044264F /* StripeApplePay */; };
+		1CD132BA2DB42EB40044264F /* StripePaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD132B92DB42EB40044264F /* StripePaymentsUI */; };
+		1CD132BC2DB42EB70044264F /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD132BB2DB42EB70044264F /* GoogleMaps */; };
+		1CD132BE2DB42EBB0044264F /* BRLMPrinterKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD132BD2DB42EBB0044264F /* BRLMPrinterKit */; };
+		1CD132C02DB42EC10044264F /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD132BF2DB42EC10044264F /* GoogleSignInSwift */; };
+		1CDE04762DB0DA010041DA3F /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 1CDE04752DB0DA010041DA3F /* GoogleSignIn */; };
+		1CDE04782DB0DA010041DA3F /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 1CDE04772DB0DA010041DA3F /* GoogleSignInSwift */; };
+		3A9396202EA2496D00D99A07 /* NSUserTrackingUsageDescription.txt in Resources */ = {isa = PBXBuildFile; fileRef = 3A93961F2EA2496D00D99A07 /* NSUserTrackingUsageDescription.txt */; };
+		3AB2E2042E5F175000B1D04A /* FacebookCore in Frameworks */ = {isa = PBXBuildFile; productRef = 3AB2E2032E5F175000B1D04A /* FacebookCore */; };
+		3AB2E2062E5F1B4500B1D04A /* FacebookCore in Frameworks */ = {isa = PBXBuildFile; productRef = 3AB2E2052E5F1B4500B1D04A /* FacebookCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1C3BB8462E01885500746394 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1CD062282DB09D0F009D0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1C3BB8382E01885300746394;
+			remoteInfo = "Angiolo AppClip";
+		};
+		1CC9660B2DDF272400B70752 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1CD062282DB09D0F009D0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1CC965FD2DDF272200B70752;
+			remoteInfo = miniBB;
+		};
+		1CC966452DDF29C300B70752 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1CD062282DB09D0F009D0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1CC966372DDF29C000B70752;
+			remoteInfo = miniCP;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1C3BB84D2E01885500746394 /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CD135AF2DB456D10044264F /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CDE079F2DB15AF20041DA3F /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1C073A7A2DF6CB90006DF039 /* Hagai Bread.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Hagai Bread.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C3BB7D52E017BAF00746394 /* Angiolo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Angiolo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C3BB8392E01885300746394 /* Angiolo AppClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Angiolo AppClip.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CC965FE2DDF272200B70752 /* miniBB.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = miniBB.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CC966382DDF29C000B70752 /* miniCP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = miniCP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CD062302DB09D0F009D0D86 /* Beigel Bake.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Beigel Bake.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CD132A72DB42E940044264F /* Circus Pizza.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Circus Pizza.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A93961F2EA2496D00D99A07 /* NSUserTrackingUsageDescription.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = NSUserTrackingUsageDescription.txt; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1C073AAB2DF6CBAF006DF039 /* Exceptions for "Beigel Bake" folder in "Hagai Bread" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"0. Extentions/Account.swift",
+				"0. Extentions/MyOrders.swift",
+				"1. Shop/ShopModel.swift",
+				"1. Shop/ShopSheets.swift",
+				"1. Shop/ShopView.swift",
+				"2. Checkout/Address.swift",
+				"2. Checkout/Card.swift",
+				"2. Checkout/CheckoutModel.swift",
+				"2. Checkout/CheckoutSheets.swift",
+				"2. Checkout/CheckoutView.swift",
+				"3. Tracker/InvoiceView.swift",
+				"3. Tracker/TrackerNew.swift",
+				"3. Tracker/TrackerView.swift",
+				"3. Tracker/TrackerViewModel.swift",
+				Admin/AdminModel.swift,
+				Admin/AnalyticsView.swift,
+				Admin/HistoryView.swift,
+				Admin/Kitchen.swift,
+				Admin/Orders.swift,
+				Admin/Untitled.swift,
+				Assets/SplashView.swift,
+				MiniApps/miniBase.swift,
+				MiniApps/Minis.swift,
+				Screen/Screen.swift,
+				Tools/AppDelegate.swift,
+				Tools/AppState.swift,
+				Tools/Helpers.swift,
+				Tools/Login.swift,
+				Tools/Models.swift,
+				Tools/PrinterManager.swift,
+				Tools/Stripe.swift,
+			);
+			target = 1C073A792DF6CB90006DF039 /* Hagai Bread */;
+		};
+		1C3BB7E42E017BC700746394 /* Exceptions for "Angiolo" folder in "Angiolo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1C3BB7D42E017BAF00746394 /* Angiolo */;
+		};
+		1C3BB80B2E0182D200746394 /* Exceptions for "Beigel Bake" folder in "Angiolo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"0. Extentions/Account.swift",
+				"0. Extentions/MyOrders.swift",
+				"1. Shop/ShopModel.swift",
+				"1. Shop/ShopSheets.swift",
+				"1. Shop/ShopView.swift",
+				"2. Checkout/Address.swift",
+				"2. Checkout/Card.swift",
+				"2. Checkout/CheckoutModel.swift",
+				"2. Checkout/CheckoutSheets.swift",
+				"2. Checkout/CheckoutView.swift",
+				"3. Tracker/InvoiceView.swift",
+				"3. Tracker/TrackerNew.swift",
+				"3. Tracker/TrackerView.swift",
+				"3. Tracker/TrackerViewModel.swift",
+				Admin/AdminModel.swift,
+				Admin/AnalyticsView.swift,
+				Admin/HistoryView.swift,
+				Admin/Kitchen.swift,
+				Admin/Orders.swift,
+				Admin/Untitled.swift,
+				Assets/SplashView.swift,
+				MiniApps/miniBase.swift,
+				MiniApps/Minis.swift,
+				Screen/Screen.swift,
+				Tools/AppDelegate.swift,
+				Tools/AppState.swift,
+				Tools/Helpers.swift,
+				Tools/Login.swift,
+				Tools/Models.swift,
+				Tools/PrinterManager.swift,
+				Tools/Stripe.swift,
+			);
+			target = 1C3BB7D42E017BAF00746394 /* Angiolo */;
+		};
+		1C3BB84C2E01885500746394 /* Exceptions for "Angiolo AppClip" folder in "Angiolo AppClip" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1C3BB8382E01885300746394 /* Angiolo AppClip */;
+		};
+		1CC9660E2DDF272400B70752 /* Exceptions for "miniBB" folder in "miniBB" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1CC965FD2DDF272200B70752 /* miniBB */;
+		};
+		1CC966202DDF275D00B70752 /* Exceptions for "Beigel Bake" folder in "miniBB" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"0. Extentions/Account.swift",
+				"0. Extentions/MyOrders.swift",
+				"1. Shop/ShopModel.swift",
+				"1. Shop/ShopSheets.swift",
+				"1. Shop/ShopView.swift",
+				"2. Checkout/Address.swift",
+				"2. Checkout/Card.swift",
+				"2. Checkout/CheckoutModel.swift",
+				"2. Checkout/CheckoutSheets.swift",
+				"2. Checkout/CheckoutView.swift",
+				"3. Tracker/InvoiceView.swift",
+				"3. Tracker/TrackerNew.swift",
+				"3. Tracker/TrackerView.swift",
+				"3. Tracker/TrackerViewModel.swift",
+				Admin/AdminModel.swift,
+				Assets/SplashView.swift,
+				Tools/AppDelegate.swift,
+				Tools/AppState.swift,
+				Tools/Helpers.swift,
+				Tools/Login.swift,
+				Tools/Models.swift,
+				Tools/Stripe.swift,
+			);
+			target = 1CC965FD2DDF272200B70752 /* miniBB */;
+		};
+		1CC966312DDF281B00B70752 /* Exceptions for "Circus Pizza" folder in "miniBB" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Welcome.swift,
+			);
+			target = 1CC965FD2DDF272200B70752 /* miniBB */;
+		};
+		1CC9664B2DDF29C300B70752 /* Exceptions for "miniCP" folder in "miniCP" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1CC966372DDF29C000B70752 /* miniCP */;
+		};
+		1CC966602DDF2A6E00B70752 /* Exceptions for "Beigel Bake" folder in "miniCP" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"0. Extentions/Account.swift",
+				"0. Extentions/MyOrders.swift",
+				"1. Shop/ShopModel.swift",
+				"1. Shop/ShopSheets.swift",
+				"1. Shop/ShopView.swift",
+				"2. Checkout/Address.swift",
+				"2. Checkout/Card.swift",
+				"2. Checkout/CheckoutModel.swift",
+				"2. Checkout/CheckoutSheets.swift",
+				"2. Checkout/CheckoutView.swift",
+				"3. Tracker/InvoiceView.swift",
+				"3. Tracker/TrackerNew.swift",
+				"3. Tracker/TrackerView.swift",
+				"3. Tracker/TrackerViewModel.swift",
+				Admin/AdminModel.swift,
+				Assets/SplashView.swift,
+				Tools/AppDelegate.swift,
+				Tools/AppState.swift,
+				Tools/Helpers.swift,
+				Tools/Login.swift,
+				Tools/Models.swift,
+				Tools/Stripe.swift,
+			);
+			target = 1CC966372DDF29C000B70752 /* miniCP */;
+		};
+		1CC966692DDF2AA700B70752 /* Exceptions for "Circus Pizza" folder in "miniCP" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Welcome.swift,
+			);
+			target = 1CC966372DDF29C000B70752 /* miniCP */;
+		};
+		1CD132DA2DB42ED20044264F /* Exceptions for "Beigel Bake" folder in "Circus Pizza" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"0. Extentions/Account.swift",
+				"0. Extentions/MyOrders.swift",
+				"1. Shop/ShopModel.swift",
+				"1. Shop/ShopSheets.swift",
+				"1. Shop/ShopView.swift",
+				"2. Checkout/Address.swift",
+				"2. Checkout/Card.swift",
+				"2. Checkout/CheckoutModel.swift",
+				"2. Checkout/CheckoutSheets.swift",
+				"2. Checkout/CheckoutView.swift",
+				"3. Tracker/InvoiceView.swift",
+				"3. Tracker/TrackerNew.swift",
+				"3. Tracker/TrackerView.swift",
+				"3. Tracker/TrackerViewModel.swift",
+				Admin/AdminModel.swift,
+				Admin/AnalyticsView.swift,
+				Admin/bell.mp4,
+				Admin/HistoryView.swift,
+				Admin/Kitchen.swift,
+				Admin/Orders.swift,
+				Admin/Untitled.swift,
+				"Assets/Fonts/Kalam-Regular.ttf",
+				Assets/SplashView.swift,
+				Tools/AppDelegate.swift,
+				Tools/AppState.swift,
+				Tools/Helpers.swift,
+				Tools/Login.swift,
+				Tools/Models.swift,
+				Tools/PrinterManager.swift,
+				Tools/Stripe.swift,
+			);
+			target = 1CD132A62DB42E940044264F /* Circus Pizza */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		1C073AAC2DF6CBAF006DF039 /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "Hagai Bread" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 1C073A762DF6CB90006DF039 /* Sources */;
+			membershipExceptions = (
+				Admin/bell.mp4,
+				Assets/Assets.xcassets,
+				"Assets/Fonts/Kalam-Regular.ttf",
+				"Assets/Fonts/Oswald-VariableFont_wght.ttf",
+			);
+		};
+		1C3BB80C2E0182D200746394 /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "Angiolo" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 1C3BB7D12E017BAF00746394 /* Sources */;
+			membershipExceptions = (
+				Admin/bell.mp4,
+				Assets/Assets.xcassets,
+				"Assets/Fonts/Kalam-Regular.ttf",
+				"Assets/Fonts/Oswald-VariableFont_wght.ttf",
+			);
+		};
+		1CC966332DDF298600B70752 /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "miniBB" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 1CC965FA2DDF272200B70752 /* Sources */;
+			membershipExceptions = (
+				Assets/Assets.xcassets,
+			);
+		};
+		1CC9667F2DDF2C2E00B70752 /* Exceptions for "Circus Pizza" folder in "Compile Sources" phase from "miniCP" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 1CC966342DDF29C000B70752 /* Sources */;
+			membershipExceptions = (
+				Assets.xcassets,
+			);
+		};
+		1CD132DB2DB42ED20044264F /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "Circus Pizza" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 1CD132A32DB42E940044264F /* Sources */;
+			membershipExceptions = (
+				"Assets/Fonts/Oswald-VariableFont_wght.ttf",
+			);
+		};
+		3A58AA5B2E548AAA0070EF36 /* Exceptions for "miniBB" folder in "Copy Bundle Resources" phase from "miniBB" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 1CC965FC2DDF272200B70752 /* Resources */;
+			membershipExceptions = (
+				miniBB.entitlements,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1C073A7B2DF6CB90006DF039 /* Hagai Bread */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Hagai Bread";
+			sourceTree = "<group>";
+		};
+		1C3BB7D62E017BAF00746394 /* Angiolo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1C3BB7E42E017BC700746394 /* Exceptions for "Angiolo" folder in "Angiolo" target */,
+			);
+			path = Angiolo;
+			sourceTree = "<group>";
+		};
+		1C3BB8222E01880E00746394 /* Angiolo AppClip */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Angiolo AppClip";
+			sourceTree = "<group>";
+		};
+		1C3BB83A2E01885300746394 /* Angiolo AppClip */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1C3BB84C2E01885500746394 /* Exceptions for "Angiolo AppClip" folder in "Angiolo AppClip" target */,
+			);
+			path = "Angiolo AppClip";
+			sourceTree = "<group>";
+		};
+		1CC965FF2DDF272200B70752 /* miniBB */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1CC9660E2DDF272400B70752 /* Exceptions for "miniBB" folder in "miniBB" target */,
+				3A58AA5B2E548AAA0070EF36 /* Exceptions for "miniBB" folder in "Copy Bundle Resources" phase from "miniBB" target */,
+			);
+			path = miniBB;
+			sourceTree = "<group>";
+		};
+		1CC966392DDF29C000B70752 /* miniCP */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1CC9664B2DDF29C300B70752 /* Exceptions for "miniCP" folder in "miniCP" target */,
+			);
+			path = miniCP;
+			sourceTree = "<group>";
+		};
+		1CD062322DB09D0F009D0D86 /* Beigel Bake */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1CC966202DDF275D00B70752 /* Exceptions for "Beigel Bake" folder in "miniBB" target */,
+				1CC966332DDF298600B70752 /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "miniBB" target */,
+				1CD132DA2DB42ED20044264F /* Exceptions for "Beigel Bake" folder in "Circus Pizza" target */,
+				1CD132DB2DB42ED20044264F /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "Circus Pizza" target */,
+				1CC966602DDF2A6E00B70752 /* Exceptions for "Beigel Bake" folder in "miniCP" target */,
+				1C073AAB2DF6CBAF006DF039 /* Exceptions for "Beigel Bake" folder in "Hagai Bread" target */,
+				1C073AAC2DF6CBAF006DF039 /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "Hagai Bread" target */,
+				1C3BB80B2E0182D200746394 /* Exceptions for "Beigel Bake" folder in "Angiolo" target */,
+				1C3BB80C2E0182D200746394 /* Exceptions for "Beigel Bake" folder in "Compile Sources" phase from "Angiolo" target */,
+			);
+			path = "Beigel Bake";
+			sourceTree = "<group>";
+		};
+		1CD132A82DB42E940044264F /* Circus Pizza */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1CC966312DDF281B00B70752 /* Exceptions for "Circus Pizza" folder in "miniBB" target */,
+				1CC966692DDF2AA700B70752 /* Exceptions for "Circus Pizza" folder in "miniCP" target */,
+				1CC9667F2DDF2C2E00B70752 /* Exceptions for "Circus Pizza" folder in "Compile Sources" phase from "miniCP" target */,
+			);
+			path = "Circus Pizza";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1C073A772DF6CB90006DF039 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C073AB22DF6D1E8006DF039 /* StripePaymentsUI in Frameworks */,
+				1C073AB62DF6D1F0006DF039 /* StripeApplePay in Frameworks */,
+				1C073ABC2DF6D243006DF039 /* Kingfisher in Frameworks */,
+				1C073AB82DF6D1F5006DF039 /* BRLMPrinterKit in Frameworks */,
+				1C073AB02DF6D1E5006DF039 /* Stripe in Frameworks */,
+				1C073AB42DF6D1ED006DF039 /* GoogleMaps in Frameworks */,
+				1C073ABA2DF6D1F8006DF039 /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C3BB7D22E017BAF00746394 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C3BB8122E0182F700746394 /* StripeApplePay in Frameworks */,
+				1C3BB8182E01830C00746394 /* BRLMPrinterKit in Frameworks */,
+				1C3BB81A2E01831500746394 /* GoogleSignInSwift in Frameworks */,
+				1C3BB80E2E0182F000746394 /* Kingfisher in Frameworks */,
+				1C3BB8162E01830400746394 /* GoogleMaps in Frameworks */,
+				1C3BB8142E0182FC00746394 /* StripePaymentsUI in Frameworks */,
+				1C3BB8102E0182F400746394 /* Stripe in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C3BB8362E01885300746394 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CC965FB2DDF272200B70752 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CC966282DDF27DD00B70752 /* Kingfisher in Frameworks */,
+				1CC966262DDF27D900B70752 /* StripePaymentsUI in Frameworks */,
+				1CC966242DDF27D500B70752 /* StripeApplePay in Frameworks */,
+				3AB2E2062E5F1B4500B1D04A /* FacebookCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CC966352DDF29C000B70752 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CC966512DDF29FB00B70752 /* StripePaymentsUI in Frameworks */,
+				1CC9664D2DDF29ED00B70752 /* Kingfisher in Frameworks */,
+				1CC9664F2DDF29F700B70752 /* StripeApplePay in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CD0622D2DB09D0F009D0D86 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CCD8E052DB2731C0088D54B /* BRLMPrinterKit in Frameworks */,
+				1CCD8E042DB2731C0088D54B /* Stripe in Frameworks */,
+				1CCD8E032DB2731C0088D54B /* Kingfisher in Frameworks */,
+				1CD062492DB09E1C009D0D86 /* StripeApplePay in Frameworks */,
+				1CDE04782DB0DA010041DA3F /* GoogleSignInSwift in Frameworks */,
+				1CD0624E2DB09E6F009D0D86 /* GoogleMaps in Frameworks */,
+				1CD0624B2DB09E1C009D0D86 /* StripePaymentsUI in Frameworks */,
+				3AB2E2042E5F175000B1D04A /* FacebookCore in Frameworks */,
+				1CDE04762DB0DA010041DA3F /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CD132A42DB42E940044264F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CC9653A2DDF10CF00B70752 /* Stripe in Frameworks */,
+				1CD132BC2DB42EB70044264F /* GoogleMaps in Frameworks */,
+				1CD132BA2DB42EB40044264F /* StripePaymentsUI in Frameworks */,
+				1CD132BE2DB42EBB0044264F /* BRLMPrinterKit in Frameworks */,
+				1CD132C02DB42EC10044264F /* GoogleSignInSwift in Frameworks */,
+				1CD132B62DB42EA90044264F /* Kingfisher in Frameworks */,
+				1CD132B82DB42EB00044264F /* StripeApplePay in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CCD8F552DB27C480088D54B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1CD062272DB09D0F009D0D86 = {
+			isa = PBXGroup;
+			children = (
+				3A93961F2EA2496D00D99A07 /* NSUserTrackingUsageDescription.txt */,
+				1CD062322DB09D0F009D0D86 /* Beigel Bake */,
+				1CD132A82DB42E940044264F /* Circus Pizza */,
+				1CE6A6EC2DDE354C00103F51 /* Fonts */,
+				1CC965FF2DDF272200B70752 /* miniBB */,
+				1CC966392DDF29C000B70752 /* miniCP */,
+				1C073A7B2DF6CB90006DF039 /* Hagai Bread */,
+				1C3BB7D62E017BAF00746394 /* Angiolo */,
+				1C3BB8222E01880E00746394 /* Angiolo AppClip */,
+				1C3BB83A2E01885300746394 /* Angiolo AppClip */,
+				1CCD8F552DB27C480088D54B /* Frameworks */,
+				1CD062312DB09D0F009D0D86 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1CD062312DB09D0F009D0D86 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1CD062302DB09D0F009D0D86 /* Beigel Bake.app */,
+				1CD132A72DB42E940044264F /* Circus Pizza.app */,
+				1CC965FE2DDF272200B70752 /* miniBB.app */,
+				1CC966382DDF29C000B70752 /* miniCP.app */,
+				1C073A7A2DF6CB90006DF039 /* Hagai Bread.app */,
+				1C3BB7D52E017BAF00746394 /* Angiolo.app */,
+				1C3BB8392E01885300746394 /* Angiolo AppClip.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1CE6A6EC2DDE354C00103F51 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1C073A792DF6CB90006DF039 /* Hagai Bread */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C073A872DF6CB91006DF039 /* Build configuration list for PBXNativeTarget "Hagai Bread" */;
+			buildPhases = (
+				1C073A762DF6CB90006DF039 /* Sources */,
+				1C073A772DF6CB90006DF039 /* Frameworks */,
+				1C073A782DF6CB90006DF039 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1C073A7B2DF6CB90006DF039 /* Hagai Bread */,
+			);
+			name = "Hagai Bread";
+			packageProductDependencies = (
+				1C073AAF2DF6D1E5006DF039 /* Stripe */,
+				1C073AB12DF6D1E8006DF039 /* StripePaymentsUI */,
+				1C073AB32DF6D1ED006DF039 /* GoogleMaps */,
+				1C073AB52DF6D1F0006DF039 /* StripeApplePay */,
+				1C073AB72DF6D1F5006DF039 /* BRLMPrinterKit */,
+				1C073AB92DF6D1F8006DF039 /* GoogleSignIn */,
+				1C073ABB2DF6D243006DF039 /* Kingfisher */,
+			);
+			productName = "Hagai Bread";
+			productReference = 1C073A7A2DF6CB90006DF039 /* Hagai Bread.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1C3BB7D42E017BAF00746394 /* Angiolo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C3BB7E22E017BB100746394 /* Build configuration list for PBXNativeTarget "Angiolo" */;
+			buildPhases = (
+				1C3BB7D12E017BAF00746394 /* Sources */,
+				1C3BB7D22E017BAF00746394 /* Frameworks */,
+				1C3BB7D32E017BAF00746394 /* Resources */,
+				1C3BB84D2E01885500746394 /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1C3BB8472E01885500746394 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1C3BB7D62E017BAF00746394 /* Angiolo */,
+			);
+			name = Angiolo;
+			packageProductDependencies = (
+				1C3BB80D2E0182F000746394 /* Kingfisher */,
+				1C3BB80F2E0182F400746394 /* Stripe */,
+				1C3BB8112E0182F700746394 /* StripeApplePay */,
+				1C3BB8132E0182FC00746394 /* StripePaymentsUI */,
+				1C3BB8152E01830400746394 /* GoogleMaps */,
+				1C3BB8172E01830C00746394 /* BRLMPrinterKit */,
+				1C3BB8192E01831500746394 /* GoogleSignInSwift */,
+			);
+			productName = Angiolo;
+			productReference = 1C3BB7D52E017BAF00746394 /* Angiolo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1C3BB8382E01885300746394 /* Angiolo AppClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C3BB8492E01885500746394 /* Build configuration list for PBXNativeTarget "Angiolo AppClip" */;
+			buildPhases = (
+				1C3BB8352E01885300746394 /* Sources */,
+				1C3BB8362E01885300746394 /* Frameworks */,
+				1C3BB8372E01885300746394 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1C3BB83A2E01885300746394 /* Angiolo AppClip */,
+			);
+			name = "Angiolo AppClip";
+			packageProductDependencies = (
+			);
+			productName = "Angiolo AppClip";
+			productReference = 1C3BB8392E01885300746394 /* Angiolo AppClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		1CC965FD2DDF272200B70752 /* miniBB */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1CC9660F2DDF272400B70752 /* Build configuration list for PBXNativeTarget "miniBB" */;
+			buildPhases = (
+				1CC965FA2DDF272200B70752 /* Sources */,
+				1CC965FB2DDF272200B70752 /* Frameworks */,
+				1CC965FC2DDF272200B70752 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1CC965FF2DDF272200B70752 /* miniBB */,
+			);
+			name = miniBB;
+			packageProductDependencies = (
+				1CC966232DDF27D500B70752 /* StripeApplePay */,
+				1CC966252DDF27D900B70752 /* StripePaymentsUI */,
+				1CC966272DDF27DD00B70752 /* Kingfisher */,
+				3AB2E2052E5F1B4500B1D04A /* FacebookCore */,
+			);
+			productName = miniBB;
+			productReference = 1CC965FE2DDF272200B70752 /* miniBB.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		1CC966372DDF29C000B70752 /* miniCP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1CC966482DDF29C300B70752 /* Build configuration list for PBXNativeTarget "miniCP" */;
+			buildPhases = (
+				1CC966342DDF29C000B70752 /* Sources */,
+				1CC966352DDF29C000B70752 /* Frameworks */,
+				1CC966362DDF29C000B70752 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1CC966392DDF29C000B70752 /* miniCP */,
+			);
+			name = miniCP;
+			packageProductDependencies = (
+				1CC9664C2DDF29ED00B70752 /* Kingfisher */,
+				1CC9664E2DDF29F700B70752 /* StripeApplePay */,
+				1CC966502DDF29FB00B70752 /* StripePaymentsUI */,
+			);
+			productName = miniCP;
+			productReference = 1CC966382DDF29C000B70752 /* miniCP.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		1CD0622F2DB09D0F009D0D86 /* Beigel Bake */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1CD0623F2DB09D11009D0D86 /* Build configuration list for PBXNativeTarget "Beigel Bake" */;
+			buildPhases = (
+				1CD0622C2DB09D0F009D0D86 /* Sources */,
+				1CD0622D2DB09D0F009D0D86 /* Frameworks */,
+				1CD0622E2DB09D0F009D0D86 /* Resources */,
+				1CDE079F2DB15AF20041DA3F /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1CC9660C2DDF272400B70752 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1CD062322DB09D0F009D0D86 /* Beigel Bake */,
+			);
+			name = "Beigel Bake";
+			packageProductDependencies = (
+				1CD062432DB09DAA009D0D86 /* Kingfisher */,
+				1CD062462DB09E1C009D0D86 /* Stripe */,
+				1CD062482DB09E1C009D0D86 /* StripeApplePay */,
+				1CD0624A2DB09E1C009D0D86 /* StripePaymentsUI */,
+				1CD0624D2DB09E6F009D0D86 /* GoogleMaps */,
+				1CDE04672DB0D18D0041DA3F /* BRLMPrinterKit */,
+				1CDE04752DB0DA010041DA3F /* GoogleSignIn */,
+				1CDE04772DB0DA010041DA3F /* GoogleSignInSwift */,
+				3AB2E2032E5F175000B1D04A /* FacebookCore */,
+			);
+			productName = "Studio Native";
+			productReference = 1CD062302DB09D0F009D0D86 /* Beigel Bake.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1CD132A62DB42E940044264F /* Circus Pizza */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1CD132B22DB42E960044264F /* Build configuration list for PBXNativeTarget "Circus Pizza" */;
+			buildPhases = (
+				1CD132A32DB42E940044264F /* Sources */,
+				1CD132A42DB42E940044264F /* Frameworks */,
+				1CD132A52DB42E940044264F /* Resources */,
+				1CD135AF2DB456D10044264F /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1CC966462DDF29C300B70752 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1CD132A82DB42E940044264F /* Circus Pizza */,
+			);
+			name = "Circus Pizza";
+			packageProductDependencies = (
+				1CD132B52DB42EA90044264F /* Kingfisher */,
+				1CD132B72DB42EB00044264F /* StripeApplePay */,
+				1CD132B92DB42EB40044264F /* StripePaymentsUI */,
+				1CD132BB2DB42EB70044264F /* GoogleMaps */,
+				1CD132BD2DB42EBB0044264F /* BRLMPrinterKit */,
+				1CD132BF2DB42EC10044264F /* GoogleSignInSwift */,
+				1CC965392DDF10CF00B70752 /* Stripe */,
+			);
+			productName = "Circus Pizza";
+			productReference = 1CD132A72DB42E940044264F /* Circus Pizza.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1CD062282DB09D0F009D0D86 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					New,
+				);
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					1C073A792DF6CB90006DF039 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					1C3BB7D42E017BAF00746394 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					1C3BB8382E01885300746394 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					1CC965FD2DDF272200B70752 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					1CC966372DDF29C000B70752 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					1CD0622F2DB09D0F009D0D86 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					1CD132A62DB42E940044264F = {
+						CreatedOnToolsVersion = 16.1;
+					};
+				};
+			};
+			buildConfigurationList = 1CD0622B2DB09D0F009D0D86 /* Build configuration list for PBXProject "Studio Native" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1CD062272DB09D0F009D0D86;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */,
+				1CD0624C2DB09E6F009D0D86 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */,
+				1CDE04662DB0D18D0041DA3F /* XCRemoteSwiftPackageReference "BRLMPrinterKit" */,
+				1CDE04742DB0DA000041DA3F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				3AB2E2022E5F175000B1D04A /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1CD062312DB09D0F009D0D86 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1CD0622F2DB09D0F009D0D86 /* Beigel Bake */,
+				1CC965FD2DDF272200B70752 /* miniBB */,
+				1CD132A62DB42E940044264F /* Circus Pizza */,
+				1CC966372DDF29C000B70752 /* miniCP */,
+				1C073A792DF6CB90006DF039 /* Hagai Bread */,
+				1C3BB7D42E017BAF00746394 /* Angiolo */,
+				1C3BB8382E01885300746394 /* Angiolo AppClip */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1C073A782DF6CB90006DF039 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C3BB7D32E017BAF00746394 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A9396202EA2496D00D99A07 /* NSUserTrackingUsageDescription.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C3BB8372E01885300746394 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CC965FC2DDF272200B70752 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CC966362DDF29C000B70752 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CD0622E2DB09D0F009D0D86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CD132A52DB42E940044264F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1C073A762DF6CB90006DF039 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C3BB7D12E017BAF00746394 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C3BB8352E01885300746394 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CC965FA2DDF272200B70752 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CC966342DDF29C000B70752 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CD0622C2DB09D0F009D0D86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CD132A32DB42E940044264F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1C3BB8472E01885500746394 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1C3BB8382E01885300746394 /* Angiolo AppClip */;
+			targetProxy = 1C3BB8462E01885500746394 /* PBXContainerItemProxy */;
+		};
+		1CC9660C2DDF272400B70752 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1CC965FD2DDF272200B70752 /* miniBB */;
+			targetProxy = 1CC9660B2DDF272400B70752 /* PBXContainerItemProxy */;
+		};
+		1CC966462DDF29C300B70752 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1CC966372DDF29C000B70752 /* miniCP */;
+			targetProxy = 1CC966452DDF29C300B70752 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C073A852DF6CB91006DF039 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = hagai;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"Hagai Bread/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Hagai-Bread-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "חגי והלחם";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = hagai.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Native.Hagai-Bread";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C073A862DF6CB91006DF039 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = hagai;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"Hagai Bread/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Hagai-Bread-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "חגי והלחם";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = hagai.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Native.Hagai-Bread";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1C3BB7E02E017BB100746394 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ang;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Angiolo/Angiolo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_ASSET_PATHS = "\"Angiolo/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Angiolo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = Ang.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Native.Angiolo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C3BB7E12E017BB100746394 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ang;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Angiolo/Angiolo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_ASSET_PATHS = "\"Angiolo/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Angiolo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = Ang.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Native.Angiolo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1C3BB84A2E01885500746394 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ang;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Angiolo AppClip/Angiolo_AppClip.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "\"Angiolo AppClip/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Angiolo AppClip/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Angiolo;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Native.Angiolo.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C3BB84B2E01885500746394 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ang;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Angiolo AppClip/Angiolo_AppClip.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "\"Angiolo AppClip/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Angiolo AppClip/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Angiolo;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Native.Angiolo.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1CC966102DDF272400B70752 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = bbIconRed4;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = miniBB/miniBB.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"miniBB/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = miniBB/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Beigel Bake";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 43.4;
+				"OTHER_SWIFT_FLAGS[arch=*]" = "-DAPPCLIP";
+				PRODUCT_BUNDLE_IDENTIFIER = beigel.co.uk.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1CC966112DDF272400B70752 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = bbIconRed4;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = miniBB/miniBB.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"miniBB/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = miniBB/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Beigel Bake";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 43.4;
+				"OTHER_SWIFT_FLAGS[arch=*]" = "-DAPPCLIP";
+				PRODUCT_BUNDLE_IDENTIFIER = beigel.co.uk.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1CC966492DDF29C300B70752 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = cpIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = miniCP/miniCP.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"miniCP/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = miniCP/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Circus Pizza";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 4.7;
+				"OTHER_SWIFT_FLAGS[arch=*]" = "-DAPPCLIP";
+				PRODUCT_BUNDLE_IDENTIFIER = slice.co.uk.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1CC9664A2DDF29C300B70752 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = cpIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = miniCP/miniCP.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"miniCP/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = miniCP/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Circus Pizza";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 4.7;
+				"OTHER_SWIFT_FLAGS[arch=*]" = "-DAPPCLIP";
+				PRODUCT_BUNDLE_IDENTIFIER = slice.co.uk.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1CD0623D2DB09D11009D0D86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1CD0623E2DB09D11009D0D86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1CD062402DB09D11009D0D86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = bbIconRed4;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(PROJECT_DIR)/BeigelBake.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Studio-Native-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Beigel Bake";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This identifier will be used to deliver better, more relevant ads and to measure ad performance.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = BeigelBake.storyboard;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 2.5;
+				MARKETING_VERSION = 44.0;
+				PRODUCT_BUNDLE_IDENTIFIER = minitel.co.uk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 1;
+			};
+			name = Debug;
+		};
+		1CD062412DB09D11009D0D86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = bbIconRed4;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(PROJECT_DIR)/BeigelBake.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Studio-Native-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Beigel Bake";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This identifier will be used to deliver better, more relevant ads and to measure ad performance.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = BeigelBake.storyboard;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 2.5;
+				MARKETING_VERSION = 44.0;
+				PRODUCT_BUNDLE_IDENTIFIER = minitel.co.uk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 1;
+			};
+			name = Release;
+		};
+		1CD132B32DB42E960044264F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = cpIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Circus Pizza/Circus PizzaDebug.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 37;
+				DEVELOPMENT_ASSET_PATHS = "\"Circus Pizza/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Circus-Pizza-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Circus Pizza";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = circusPizza.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3;
+				OTHER_SWIFT_FLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = minitel.co.uk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1CD132B42DB42E960044264F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = cpIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Circus Pizza/Circus Pizza.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 37;
+				DEVELOPMENT_ASSET_PATHS = "\"Circus Pizza/Preview Content\"";
+				DEVELOPMENT_TEAM = V22SRJBXN7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Circus-Pizza-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Circus Pizza";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = circusPizza.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3;
+				OTHER_SWIFT_FLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = minitel.co.uk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1C073A872DF6CB91006DF039 /* Build configuration list for PBXNativeTarget "Hagai Bread" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C073A852DF6CB91006DF039 /* Debug */,
+				1C073A862DF6CB91006DF039 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1C3BB7E22E017BB100746394 /* Build configuration list for PBXNativeTarget "Angiolo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C3BB7E02E017BB100746394 /* Debug */,
+				1C3BB7E12E017BB100746394 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1C3BB8492E01885500746394 /* Build configuration list for PBXNativeTarget "Angiolo AppClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C3BB84A2E01885500746394 /* Debug */,
+				1C3BB84B2E01885500746394 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1CC9660F2DDF272400B70752 /* Build configuration list for PBXNativeTarget "miniBB" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1CC966102DDF272400B70752 /* Debug */,
+				1CC966112DDF272400B70752 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1CC966482DDF29C300B70752 /* Build configuration list for PBXNativeTarget "miniCP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1CC966492DDF29C300B70752 /* Debug */,
+				1CC9664A2DDF29C300B70752 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1CD0622B2DB09D0F009D0D86 /* Build configuration list for PBXProject "Studio Native" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1CD0623D2DB09D11009D0D86 /* Debug */,
+				1CD0623E2DB09D11009D0D86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1CD0623F2DB09D11009D0D86 /* Build configuration list for PBXNativeTarget "Beigel Bake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1CD062402DB09D11009D0D86 /* Debug */,
+				1CD062412DB09D11009D0D86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1CD132B22DB42E960044264F /* Build configuration list for PBXNativeTarget "Circus Pizza" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1CD132B32DB42E960044264F /* Debug */,
+				1CD132B42DB42E960044264F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.3.2;
+			};
+		};
+		1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stripe/stripe-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 24.11.1;
+			};
+		};
+		1CD0624C2DB09E6F009D0D86 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-maps-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.4.0;
+			};
+		};
+		1CDE04662DB0D18D0041DA3F /* XCRemoteSwiftPackageReference "BRLMPrinterKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/envoy/BRLMPrinterKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.3.1;
+			};
+		};
+		1CDE04742DB0DA000041DA3F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+		3AB2E2022E5F175000B1D04A /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/facebook-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 14.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C073AAF2DF6D1E5006DF039 /* Stripe */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = Stripe;
+		};
+		1C073AB12DF6D1E8006DF039 /* StripePaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentsUI;
+		};
+		1C073AB32DF6D1ED006DF039 /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD0624C2DB09E6F009D0D86 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+		1C073AB52DF6D1F0006DF039 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		1C073AB72DF6D1F5006DF039 /* BRLMPrinterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04662DB0D18D0041DA3F /* XCRemoteSwiftPackageReference "BRLMPrinterKit" */;
+			productName = BRLMPrinterKit;
+		};
+		1C073AB92DF6D1F8006DF039 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04742DB0DA000041DA3F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		1C073ABB2DF6D243006DF039 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		1C3BB80D2E0182F000746394 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		1C3BB80F2E0182F400746394 /* Stripe */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = Stripe;
+		};
+		1C3BB8112E0182F700746394 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		1C3BB8132E0182FC00746394 /* StripePaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentsUI;
+		};
+		1C3BB8152E01830400746394 /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD0624C2DB09E6F009D0D86 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+		1C3BB8172E01830C00746394 /* BRLMPrinterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04662DB0D18D0041DA3F /* XCRemoteSwiftPackageReference "BRLMPrinterKit" */;
+			productName = BRLMPrinterKit;
+		};
+		1C3BB8192E01831500746394 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04742DB0DA000041DA3F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		1CC965392DDF10CF00B70752 /* Stripe */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = Stripe;
+		};
+		1CC966232DDF27D500B70752 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		1CC966252DDF27D900B70752 /* StripePaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentsUI;
+		};
+		1CC966272DDF27DD00B70752 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		1CC9664C2DDF29ED00B70752 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		1CC9664E2DDF29F700B70752 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		1CC966502DDF29FB00B70752 /* StripePaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentsUI;
+		};
+		1CD062432DB09DAA009D0D86 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		1CD062462DB09E1C009D0D86 /* Stripe */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = Stripe;
+		};
+		1CD062482DB09E1C009D0D86 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		1CD0624A2DB09E1C009D0D86 /* StripePaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentsUI;
+		};
+		1CD0624D2DB09E6F009D0D86 /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD0624C2DB09E6F009D0D86 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+		1CD132B52DB42EA90044264F /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062422DB09DAA009D0D86 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		1CD132B72DB42EB00044264F /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		1CD132B92DB42EB40044264F /* StripePaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD062452DB09E1C009D0D86 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentsUI;
+		};
+		1CD132BB2DB42EB70044264F /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CD0624C2DB09E6F009D0D86 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+		1CD132BD2DB42EBB0044264F /* BRLMPrinterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04662DB0D18D0041DA3F /* XCRemoteSwiftPackageReference "BRLMPrinterKit" */;
+			productName = BRLMPrinterKit;
+		};
+		1CD132BF2DB42EC10044264F /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04742DB0DA000041DA3F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		1CDE04672DB0D18D0041DA3F /* BRLMPrinterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04662DB0D18D0041DA3F /* XCRemoteSwiftPackageReference "BRLMPrinterKit" */;
+			productName = BRLMPrinterKit;
+		};
+		1CDE04752DB0DA010041DA3F /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04742DB0DA000041DA3F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		1CDE04772DB0DA010041DA3F /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CDE04742DB0DA000041DA3F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		3AB2E2032E5F175000B1D04A /* FacebookCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3AB2E2022E5F175000B1D04A /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */;
+			productName = FacebookCore;
+		};
+		3AB2E2052E5F1B4500B1D04A /* FacebookCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3AB2E2022E5F175000B1D04A /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */;
+			productName = FacebookCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1CD062282DB09D0F009D0D86 /* Project object */;
+}

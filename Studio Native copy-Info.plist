@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.googleusercontent.apps.920565642959-jbm9qq1rarst44akml65q4qhhuu3424g</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.920565642959-jbm9qq1rarst44akml65q4qhhuu3424g</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string> com.yourcompany.beigel</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>beigel</string>
+			</array>
+		</dict>
+	</array>
+	<key>GIDClientID</key>
+	<string>920565642959-jbm9qq1rarst44akml65q4qhhuu3424g.apps.googleusercontent.com</string>
+	<key>SHOP_ID</key>
+	<string>23</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Oswald-VariableFont_wght.ttf</string>
+	</array>
+</dict>
+</plist>

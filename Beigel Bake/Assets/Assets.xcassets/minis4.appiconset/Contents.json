@@ -1,0 +1,38 @@
+{
+  "images" : [
+    {
+      "filename" : "c96ad89b06660eb9ea437709d882b5485cd8644acda08497ddcf93719e98828b 1.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "dark"
+        }
+      ],
+      "filename" : "c96ad89b06660eb9ea437709d882b5485cd8644acda08497ddcf93719e98828b.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "tinted"
+        }
+      ],
+      "filename" : "c96ad89b06660eb9ea437709d882b5485cd8644acda08497ddcf93719e98828b 2.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

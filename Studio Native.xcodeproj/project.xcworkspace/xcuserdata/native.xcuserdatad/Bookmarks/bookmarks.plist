@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>top-level-items</key>
+	<array>
+		<dict>
+			<key>destination</key>
+			<dict>
+				<key>location-parameters</key>
+				<dict>
+					<key>EndingColumnNumber</key>
+					<string>0</string>
+					<key>EndingLineNumber</key>
+					<string>192</string>
+					<key>StartingColumnNumber</key>
+					<string>0</string>
+					<key>StartingLineNumber</key>
+					<string>126</string>
+					<key>Timestamp</key>
+					<string>768140491.889647</string>
+				</dict>
+				<key>rebasable-url</key>
+				<dict>
+					<key>base</key>
+					<string>workspace</string>
+					<key>payload</key>
+					<dict>
+						<key>relative-path</key>
+						<string>Studio Native/Tools/Helpers.swift</string>
+					</dict>
+				</dict>
+			</dict>
+			<key>text-context</key>
+			<dict>
+				<key>focused</key>
+				<string>func getMinitel() -&gt; String {
+    UserDefaults.standard.string(forKey: "minitel") ?? "0"
+}
+
+func getIsLogin() -&gt; String {
+    UserDefaults.standard.string(forKey: "isLogin") ?? "1"
+}
+
+func getIconDark() -&gt; String {
+    UserDefaults.standard.string(forKey: "iconDark") ?? "0"
+}
+
+func getDoodle() -&gt; String {
+    UserDefaults.standard.string(forKey: "doodle") ?? "0"
+}
+
+func getAutoRoom() -&gt; String {
+    UserDefaults.standard.string(forKey: "autoRoom") ?? "0"
+}
+
+func getTitle() -&gt; String {
+    UserDefaults.standard.string(forKey: "title") ?? ""
+}
+
+func getHeaderTitle() -&gt; String {
+    if let t = UserDefaults.standard.string(forKey: "headerTitle") {
+        return decodeHTMLEntities(t)
+    }
+    return ""
+}
+
+func getHeaderSubitle() -&gt; String {
+    if let s = UserDefaults.standard.string(forKey: "headerSubtitle") {
+        return decodeHTMLEntities(s)
+    }
+    return ""
+}
+
+func getPostcode() -&gt; String {
+    UserDefaults.standard.string(forKey: "postcode") ?? ""
+}
+
+func getAddress() -&gt; String {
+    UserDefaults.standard.string(forKey: "address") ?? ""
+}
+
+func getBio() -&gt; String {
+    UserDefaults.standard.string(forKey: "bio") ?? ""
+}
+
+func getPrinterSerialNumber() -&gt; String {
+    UserDefaults.standard.string(forKey: "printerSerialNumber") ?? ""
+}
+
+func getIconInvoice() -&gt; String {
+    
+    UserDefaults.standard.string(forKey: "iconInvoice") ?? ""
+}
+
+func getType() -&gt; String {
+    UserDefaults.standard.string(forKey: "type") ?? ""
+}
+
+func getBrandIcon() -&gt; String {
+    UserDefaults.standard.string(forKey: "brandIcon") ?? ""
+}
+</string>
+				<key>leading</key>
+				<string>}
+
+</string>
+				<key>trailing</key>
+				<string>
+
+
+</string>
+			</dict>
+			<key>title</key>
+			<string>Error: Invalid redeclaration of 'getDoodle()'</string>
+			<key>type</key>
+			<string>bookmark</string>
+		</dict>
+	</array>
+</dict>
+</plist>

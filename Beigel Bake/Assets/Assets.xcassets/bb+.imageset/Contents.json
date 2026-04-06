@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "74214DEA-F297-43FC-B792-69DD31FF3117 2.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "74214DEA-F297-43FC-B792-69DD31FF3117 1.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "74214DEA-F297-43FC-B792-69DD31FF3117.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
